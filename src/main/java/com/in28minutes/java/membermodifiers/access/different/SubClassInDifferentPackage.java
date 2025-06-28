@@ -16,7 +16,7 @@ public class SubClassInDifferentPackage extends ExampleClass {
 		protectedVariable = 5;
 		protectedMethod();
 
-		// privateVariable is not visible to SubClass
+		// defaultVariable is not visible to SubClass
 		// Below Line, uncommented, would give compiler error
 		// defaultVariable = 5; //COMPILE ERROR
 		// defaultMethod();
